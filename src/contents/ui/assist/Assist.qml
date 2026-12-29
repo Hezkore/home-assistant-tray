@@ -17,7 +17,10 @@ Item {
 	readonly property bool isConnected: connection.status === Connection.Status.Connected
 	readonly property bool isAvailable: isConnected && pipeline !== null
 	readonly property bool canHear: isAvailable && pipeline.stt_engine !== null
-	readonly property bool canSpeak: isAvailable && pipeline.tts_engine !== null && speaker.status === Loader.Ready
+	readonly property bool canSpeak: isAvailable && pipeline.tts_engine !== null && speakerFile.status === Component.Ready
+
+	/** Only tells whether the system has QtMultimedia. The speaker itself takes much memory, so it is there only during an answer. */
+	readonly property Component speakerFile: Qt.createComponent("Speaker.qml")
 	readonly property alias isListening: microphone.isOpen
 	readonly property alias messages: messageModel
 
@@ -92,7 +95,7 @@ Item {
 		if (turn?.isRunning)
 			connection.unsubscribe(turn.subscription)
 		closeMicrophone()
-		speaker.item?.stop()
+		speaker.active = false
 		hasAnswer = false
 		turn = null
 	}
@@ -165,6 +168,10 @@ Item {
 			turn.pieces.forEach(sendSound)
 			turn.pieces = null
 			break
+		case "stt-vad-start":
+			// The first time takes a moment, which nobody notices while they speak
+			speaker.active = canSpeak
+			break
 		case "stt-vad-end":
 			closeMicrophone()
 			break
@@ -181,6 +188,7 @@ Item {
 			break
 		case "tts-end":
 			turn.isSpeaking = true
+			speaker.active = true
 			speaker.item.say(connection.currentAddress + data.tts_output.url)
 			break
 		case "run-end":
@@ -270,7 +278,8 @@ Item {
 
 	Loader {
 		id: speaker
-		source: "Speaker.qml"
+		active: false
+		sourceComponent: assist.speakerFile
 	}
 
 	Connections {
