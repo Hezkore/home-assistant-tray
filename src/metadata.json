@@ -1,0 +1,24 @@
+{
+	"KPackageStructure": "Plasma/Applet",
+	"KPlugin": {
+		"Authors": [
+			{
+				"Name": "Hezkore"
+			}
+		],
+		"Category": "Utilities",
+		"Description": "An unofficial Home Assistant widget for the system tray",
+		"Description[de]": "Ein inoffizielles Home-Assistant-Widget für den Systemabschnitt der Kontrollleiste",
+		"Description[sv]": "En inofficiell widget för Home Assistant i systembrickan",
+		"EnabledByDefault": true,
+		"Icon": "user-home-symbolic",
+		"Id": "se.hezkore.home-assistant-tray",
+		"License": "GPL-3.0-or-later",
+		"Name": "Home Assistant Tray",
+		"Version": "0.1.0",
+		"Website": "https://github.com/Hezkore/home-assistant-tray"
+	},
+	"X-Plasma-API-Minimum-Version": "6.4",
+	"X-Plasma-NotificationArea": "true",
+	"X-Plasma-NotificationAreaCategory": "SystemServices"
+}

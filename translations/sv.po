@@ -1,0 +1,390 @@
+# Swedish translations for home-assistant-tray.
+# Copyright (C) 2026 Hezkore
+# This file is distributed under the same license as the home-assistant-tray package.
+# Hezkore, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Home Assistant Tray\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 05:51+0100\n"
+"PO-Revision-Date: 2026-12-29 04:53+0100\n"
+"Last-Translator: Hezkore\n"
+"Language-Team: none\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/contents/config/config.qml
+msgid "Home"
+msgstr "Hem"
+
+#: src/contents/ui/AddressProblem.qml
+msgid "No Home Assistant answers at %1."
+msgstr "Ingen Home Assistant svarar på %1."
+
+#: src/contents/ui/AddressProblem.qml
+msgid ""
+"This computer does not trust the certificate of %1. Try the address your "
+"home uses on its own network, such as http://homeassistant.local:8123."
+msgstr ""
+"Den här datorn litar inte på certifikatet för %1. Prova adressen som ditt "
+"hem använder i sitt eget nätverk, till exempel http://"
+"homeassistant.local:8123."
+
+#: src/contents/ui/AddressProblem.qml
+msgid "The login did not finish."
+msgstr "Inloggningen blev inte klar."
+
+#: src/contents/ui/AddressProblem.qml
+msgid "Install Python 3 to connect."
+msgstr "Installera Python 3 för att ansluta."
+
+#: src/contents/ui/assist/Assist.qml
+msgid "I did not hear anything."
+msgstr "Jag hörde ingenting."
+
+#: src/contents/ui/assist/Assist.qml
+msgid "The connection was lost. Ask again."
+msgstr "Anslutningen bröts. Fråga igen."
+
+#: src/contents/ui/assist/Assist.qml
+msgid "The microphone does not work."
+msgstr "Mikrofonen fungerar inte."
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Assist"
+msgstr "Assist"
+
+#: src/contents/ui/AssistScreen.qml src/contents/ui/DeviceScreen.qml
+msgid "Back"
+msgstr "Tillbaka"
+
+#: src/contents/ui/AssistScreen.qml
+msgctxt "@action:button Clear the conversation"
+msgid "Clear"
+msgstr "Rensa"
+
+#: src/contents/ui/AssistScreen.qml
+msgid "How can I help?"
+msgstr "Hur kan jag hjälpa till?"
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Listening..."
+msgstr "Lyssnar..."
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Type a message..."
+msgstr "Skriv ett meddelande..."
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Stop listening"
+msgstr "Sluta lyssna"
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Speak"
+msgstr "Prata"
+
+#: src/contents/ui/AssistScreen.qml
+msgid "Send"
+msgstr "Skicka"
+
+#: src/contents/ui/CameraView.qml
+msgid "Install %1 to see this camera live"
+msgstr "Installera %1 för att se kameran live"
+
+#: src/contents/ui/CameraView.qml
+msgid "This camera gives no live video right now"
+msgstr "Kameran ger ingen livebild just nu"
+
+#: src/contents/ui/CameraView.qml
+msgctxt "@info A camera shows what happens now"
+msgid "Live"
+msgstr "Live"
+
+#: src/contents/ui/CameraView.qml
+msgctxt "@action:button"
+msgid "Unmute"
+msgstr "Slå på ljudet"
+
+#: src/contents/ui/CameraView.qml
+msgctxt "@action:button"
+msgid "Mute"
+msgstr "Stäng av ljudet"
+
+#: src/contents/ui/CameraView.qml
+msgctxt "@action:button"
+msgid "Leave Full Screen"
+msgstr "Lämna helskärm"
+
+#: src/contents/ui/CameraView.qml
+msgctxt "@action:button"
+msgid "Full Screen"
+msgstr "Helskärm"
+
+#: src/contents/ui/ColorButton.qml src/contents/ui/ColorWheel.qml
+msgid "Color"
+msgstr "Färg"
+
+#: src/contents/ui/connection/SignIn.qml
+msgid "You are logged in and can close this tab."
+msgstr "Du är inloggad och kan stänga den här fliken."
+
+#: src/contents/ui/devices/Devices.qml
+msgid "Unavailable"
+msgstr "Otillgänglig"
+
+#: src/contents/ui/devices/Devices.qml
+msgid "Unknown"
+msgstr "Okänd"
+
+#: src/contents/ui/devices/Devices.qml
+msgctxt ""
+"@info What a thermostat measures, after its state, such as Heat, now 21 °C"
+msgid "now %1"
+msgstr "nu %1"
+
+#: src/contents/ui/devices/Devices.qml
+msgctxt "@title The devices without a room"
+msgid "Other"
+msgstr "Övrigt"
+
+#: src/contents/ui/devices/Devices.qml
+msgid "All lights"
+msgstr "Alla lampor"
+
+#: src/contents/ui/devices/Devices.qml
+msgid "%1 did not change. %2"
+msgstr "%1 ändrades inte. %2"
+
+#: src/contents/ui/devices/Devices.qml
+msgctxt "@info How many lights of a room are on"
+msgid "%1 on"
+msgid_plural "%1 on"
+msgstr[0] "%1 tänd"
+msgstr[1] "%1 tända"
+
+#: src/contents/ui/devices/Devices.qml
+msgctxt "@title The rooms without a floor"
+msgid "Other rooms"
+msgstr "Andra rum"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@title:tab A short word, since all tabs are side by side"
+msgid "Home"
+msgstr "Hem"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@title:tab A short word, since all tabs are side by side"
+msgid "Lights"
+msgstr "Lampor"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@title:tab A short word, since all tabs are side by side"
+msgid "Climate"
+msgstr "Klimat"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@title:tab A short word, since all tabs are side by side"
+msgid "Security"
+msgstr "Säkerhet"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@title:tab A short word, since all tabs are side by side"
+msgid "Media"
+msgstr "Media"
+
+#: src/contents/ui/HomeScreen.qml
+msgctxt "@info:placeholder"
+msgid "Search or ask Assist..."
+msgstr "Sök eller fråga Assist..."
+
+#: src/contents/ui/HomeScreen.qml
+msgid "Back to all rooms"
+msgstr "Tillbaka till alla rum"
+
+#: src/contents/ui/HomeScreen.qml
+msgid "No matches"
+msgstr "Inga träffar"
+
+#: src/contents/ui/HomeScreen.qml
+msgid "Your home has no devices yet"
+msgstr "Ditt hem har inga enheter än"
+
+#: src/contents/ui/HomeScreen.qml
+msgid "Press Enter to ask Assist."
+msgstr "Tryck på Enter för att fråga Assist."
+
+#: src/contents/ui/LampPage.qml
+msgctxt "@label:slider From warm to cold white light"
+msgid "Warmth"
+msgstr "Färgtemperatur"
+
+#: src/contents/ui/main.qml
+msgid "Connected to %1"
+msgstr "Ansluten till %1"
+
+#: src/contents/ui/main.qml src/contents/ui/settings/HomePage.qml
+msgid "Not connected"
+msgstr "Inte ansluten"
+
+#: src/contents/ui/main.qml
+msgid "Write to Assist"
+msgstr "Skriv till Assist"
+
+#: src/contents/ui/main.qml
+msgid "Speak to Assist"
+msgstr "Prata med Assist"
+
+#: src/contents/ui/Popup.qml
+msgid "Connect to your home"
+msgstr "Anslut till ditt hem"
+
+#: src/contents/ui/Popup.qml
+msgid "Connecting to %1"
+msgstr "Ansluter till %1"
+
+#: src/contents/ui/Popup.qml
+msgid "Loading %1"
+msgstr "Läser in %1"
+
+#: src/contents/ui/Popup.qml
+msgid "%1 does not answer"
+msgstr "%1 svarar inte"
+
+#: src/contents/ui/Popup.qml
+msgid "It connects again by itself when it can."
+msgstr "Widgeten ansluter igen av sig själv när det går."
+
+#: src/contents/ui/Popup.qml
+msgid ""
+"It connects again by itself when it can. To connect from other networks, "
+"open Home Assistant, go to Settings, System, Network, and set an Internet "
+"address that starts with https."
+msgstr ""
+"Widgeten ansluter igen av sig själv när det går. För att ansluta från andra "
+"nätverk öppnar du Home Assistant, går till Inställningar, System, Nätverk "
+"och anger en internetadress som börjar med https."
+
+#: src/contents/ui/Popup.qml
+msgid "Another device has the address of %1"
+msgstr "En annan enhet har adressen till %1"
+
+#: src/contents/ui/Popup.qml
+msgid "Log in again if this is your home."
+msgstr "Logga in igen om det här är ditt hem."
+
+#: src/contents/ui/Popup.qml
+msgid "Log in to %1 again"
+msgstr "Logga in på %1 igen"
+
+#: src/contents/ui/Popup.qml
+msgid "KDE Wallet is locked"
+msgstr "KDE:s plånbok är låst"
+
+#: src/contents/ui/Popup.qml
+msgid "It keeps the login to %1."
+msgstr "Den innehåller inloggningen till %1."
+
+#: src/contents/ui/Popup.qml
+msgid "Log in with your browser"
+msgstr "Logga in med din webbläsare"
+
+#: src/contents/ui/Popup.qml
+msgid "A Qt package is missing"
+msgstr "Ett Qt-paket saknas"
+
+#: src/contents/ui/Popup.qml
+msgid ""
+"Install QtWebSockets for QML, then log out and in again. The package is "
+"called qt6-websockets on Arch, qt6-qtwebsockets-devel on Fedora, qml6-module-"
+"qtwebsockets on Debian and Ubuntu, and qt6-websockets-imports on openSUSE."
+msgstr ""
+"Installera QtWebSockets för QML och logga sedan ut och in igen. Paketet "
+"heter qt6-websockets i Arch, qt6-qtwebsockets-devel i Fedora, qml6-module-"
+"qtwebsockets i Debian och Ubuntu och qt6-websockets-imports i openSUSE."
+
+#: src/contents/ui/Popup.qml src/contents/ui/ServerList.qml
+msgid "Connect"
+msgstr "Anslut"
+
+#: src/contents/ui/Popup.qml
+msgid "Try Again"
+msgstr "Försök igen"
+
+#: src/contents/ui/Popup.qml
+msgid "Unlock"
+msgstr "Lås upp"
+
+#: src/contents/ui/Popup.qml
+msgid "Log In"
+msgstr "Logga in"
+
+#: src/contents/ui/Popup.qml
+msgid "Open the Page Again"
+msgstr "Öppna sidan igen"
+
+#: src/contents/ui/Popup.qml
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/contents/ui/ServerList.qml
+msgid "Homes on your network"
+msgstr "Hem i ditt nätverk"
+
+#: src/contents/ui/ServerList.qml
+msgid "No Home Assistant found"
+msgstr "Ingen Home Assistant hittades"
+
+#: src/contents/ui/ServerList.qml
+msgid "Or type an address, such as 192.168.1.5"
+msgstr "Eller skriv en adress, till exempel 192.168.1.5"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Open the widget and press Connect."
+msgstr "Öppna widgeten och tryck på Anslut."
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Name:"
+msgstr "Namn:"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Address:"
+msgstr "Adress:"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Sign Out"
+msgstr "Logga ut"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Layout:"
+msgstr "Layout:"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Cards"
+msgstr "Kort"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Tree"
+msgstr "Träd"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Assist:"
+msgstr "Assist:"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Clear the conversation when the popup closes"
+msgstr "Rensa konversationen när widgeten stängs"
+
+#: src/contents/ui/settings/HomePage.qml
+msgid "Set Shortcuts..."
+msgstr "Ställ in genvägar..."
+
+#: src/contents/ui/settings/HomePage.qml
+msgid ""
+"KDE Wallet does not keep the login, so you log in again after a restart."
+msgstr ""
+"KDE:s plånbok sparar inte inloggningen, så du loggar in igen efter en "
+"omstart."

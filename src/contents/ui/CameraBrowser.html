@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<style>
+		body { margin: 0; overflow: hidden }
+		video { display: block; width: 100vw; height: 100vh; object-fit: contain }
+	</style>
+	<script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+	<video autoplay></video>
+	<script>
+		const video = document.querySelector("video")
+		const stream = new MediaStream()
+
+		async function play(home, configuration, dataChannel) {
+			const peer = new RTCPeerConnection(configuration)
+
+			// A camera from Nest refuses an offer without a data channel, and never uses it
+			if (dataChannel)
+				peer.createDataChannel(dataChannel)
+			peer.addTransceiver("audio", {direction: "recvonly"})
+			peer.addTransceiver("video", {direction: "recvonly"})
+			peer.addEventListener("track", ({track}) => stream.addTrack(track))
+			peer.addEventListener("icecandidate", ({candidate}) => {
+				if (candidate?.candidate)
+					home.sendCandidate(candidate.toJSON())
+			})
+			peer.addEventListener("connectionstatechange", () => {
+				if (peer.connectionState === "failed")
+					home.fail()
+			})
+			home.answered.connect(sdp => peer.setRemoteDescription({type: "answer", sdp}).catch(home.fail))
+			home.candidateFound.connect(({candidate, sdpMid, sdpMLineIndex}) =>
+				peer.addIceCandidate({candidate, sdpMLineIndex, sdpMid: sdpMid ?? (sdpMLineIndex == null ? "0" : null)}))
+			await peer.setLocalDescription()
+			home.sendOffer(peer.localDescription.sdp)
+		}
+
+		video.srcObject = stream
+		new QWebChannel(qt.webChannelTransport, ({objects: {home}}) => {
+			video.addEventListener("playing", () => home.tellPlaying(video.videoWidth, video.videoHeight, stream.getAudioTracks().length > 0))
+			home.configured.connect((configuration, dataChannel) => play(home, configuration, dataChannel))
+			home.askConfiguration()
+		})
+	</script>
+</body>
+</html>

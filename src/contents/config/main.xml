@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+	<kcfgfile name=""/>
+	<group name="Home">
+		<entry name="loginKey" type="String"/>
+		<entry name="homeName" type="String"/>
+		<entry name="address" type="String"/>
+		<entry name="externalAddress" type="String"/>
+		<entry name="devices" type="StringList"/>
+		<entry name="openRooms" type="StringList"/>
+		<entry name="isTree" type="Bool">
+			<default>false</default>
+		</entry>
+		<entry name="isCameraMuted" type="Bool">
+			<default>false</default>
+		</entry>
+		<entry name="isConversationClearedOnClose" type="Bool">
+			<default>true</default>
+		</entry>
+		<entry name="isLoginStored" type="Bool">
+			<default>false</default>
+		</entry>
+		<entry name="isSignOutRequested" type="Bool">
+			<default>false</default>
+		</entry>
+	</group>
+</kcfg>

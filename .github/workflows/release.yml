@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish the widget when its version is new
+        run: |
+          version=$(jq --raw-output .KPlugin.Version src/metadata.json)
+          if gh release view "v$version" >/dev/null 2>&1; then
+            exit
+          fi
+          sudo apt-get install --yes gettext
+          ./build.sh
+          gh release create "v$version" home-assistant-tray.plasmoid --title "$version" --generate-notes --target "$GITHUB_SHA"
